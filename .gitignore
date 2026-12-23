@@ -1,0 +1,12 @@
+data/
+runs/
+features/
+results/
+figures/
+paper/
+*.pt
+*.npy
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+kaggle.json
